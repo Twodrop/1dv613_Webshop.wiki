@@ -1,10 +1,10 @@
 | | |
 |---|---|
-| Name | |
-| Username | |
+| Name |Robin Helander|
+| Username |rh223ea|
 | Project name | |
-| Product owner | *Your name, or company name + contact person* |
-| Tech stack | |
+| Product owner | Robin Helander |
+| Tech stack |EJS+Express+MongoDB|
 
 ## Problem and target audience
 
@@ -28,10 +28,10 @@
 
 | Part | Technology | Why |
 |---|---|---|
-| Frontend | | |
-| Backend | | |
-| Database | | |
-| Deployment | | |
+| Frontend |EJS| |
+| Backend |Node+Express| |
+| Database |MongoDB| |
+| Deployment |TBD| |
 
 ## How the documentation connects
 
