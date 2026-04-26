@@ -21,10 +21,10 @@ A user flow describes *what the user does*. A requirement formalises *what the s
 
 | Aspect | Description |
 |---|---|
-| Testing tools | |
-| Automated testing | Yes / No - which framework? |
-| Manual testing | Yes / No |
-| Untested parts | |
+| Testing tools | Browser |
+| Automated testing | No |
+| Manual testing | Yes |
+| Untested parts | None |
 
 ## Test suites
 
@@ -43,7 +43,7 @@ Coverage matrix - which requirements does each test cover?
 
 ### TC1.1 Successful registration
 
-**Requirement:** BR-1  
+**Requirement:** FR-1  
 **Precondition:** No account exists for `testuser@example.com`. App is running and the registration page is open.
 
 #### Steps
@@ -60,7 +60,7 @@ Coverage matrix - which requirements does each test cover?
 
 ### TC1.2 Registration blocked - duplicate email
 
-**Requirement:** BR-1  
+**Requirement:** FR-1  
 **Precondition:** An account for `testuser@example.com` already exists.
 
 #### Steps
@@ -77,7 +77,7 @@ Coverage matrix - which requirements does each test cover?
 
 ### TC1.3 Registration blocked - password too short
 
-**Requirement:** BR-1  
+**Requirement:** FR-1  
 **Precondition:** No account exists for `testuser@example.com`.
 
 #### Steps
