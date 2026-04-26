@@ -15,7 +15,8 @@
 - [Test Report - Iteration 2](Testning/Test-Report-1)
 
 #### Sprints
-- [Iteration 0](Sprints/Iteration-0)
+- [Iteration Report Template
+](Sprints/Iteration-0)
 - [Iteration 2](Sprints/Iteration-2)
 #### Delivery
 - [Demo](Demonstrationsfilm)
