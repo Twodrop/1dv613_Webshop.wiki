@@ -10,18 +10,11 @@ This iteration was not very good for me. I did not got a lot of work done. I did
 
 ## Time summary
 
-Time is tracked directly on each issue via `/spend`. For a full breakdown, open the [Iteration 0 milestone](https://gitlab.lnu.se/1dv613/template/project/-/milestones/1) - it shows all issues, time spent, and a burndown chart.
-
-**How to extract your time data:**
-1. Go to your milestone page - see total estimated vs spent time per issue
-2. For a per-label breakdown, filter issues by label (`development`, `learning`, etc.)
-3. For a burndown chart, the milestone page shows issue count over time - use this to see if you front- or back-loaded your work
-
 | Label | Issues | Estimated (h) | Actual (h) |
 |---|---|---|---|
-| `development` | [#4](https://gitlab.lnu.se/1dv613/template/project/-/issues/4) | 2 | 3 |
-| `learning` | [#5](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/issues/20) | - | 7 |
-| | **Total** | 4 | 13 |
+| `development` | [#7]https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/issues/7 [#8]https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/issues/8 | 6 | 3 |
+| `learning` | [#5](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/issues/20) | 8 | - |
+| | **Total** | 8 | 13 |
 | | **Total project** | | 13 |
 
 *The learning row has no estimate - it's hard to predict upfront. After a few iterations you'll get a feel for it.*
