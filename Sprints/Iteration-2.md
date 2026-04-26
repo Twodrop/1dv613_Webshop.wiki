@@ -17,4 +17,3 @@ This iteration was not very good for me. I did not got a lot of work done. I did
 | | **Total** | 8 | 13 |
 | | **Total project** | | 13 |
 
-*The learning row has no estimate - it's hard to predict upfront. After a few iterations you'll get a feel for it.*
