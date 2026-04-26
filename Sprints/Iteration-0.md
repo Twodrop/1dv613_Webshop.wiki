@@ -1,3 +1,6 @@
+---
+title: Iteration Report Template
+---
 **Milestone:** [Iteration 0](https://gitlab.lnu.se/1dv613/template/project/-/milestones/1) · **Iteration cadence:** [View in GitLab](https://gitlab.lnu.se/1dv613/template/project/-/cadences) · **Period:** 2026-03-30 - 2026-04-05
 
 ## Reflection
