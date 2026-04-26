@@ -6,8 +6,11 @@
 
 | Test | Result | Comment |
 |---|---|---|
-| TC1.1 | ✅ Pass / ❌ Fail | |
-| TC1.2 | ✅ Pass / ❌ Fail | |
+| TC1.1 | ✅ Pass | |
+| TC1.2 | ✅ Pass | |
+| TC1.3 | ✅ Pass | |
+| TC1.4 | ✅ Pass | |
+| TC1.5 | ✅ Pass | |
 
 ## Automated test coverage
 
