@@ -30,11 +30,13 @@ A user flow describes *what the user does*. A requirement formalises *what the s
 
 Coverage matrix - which requirements does each test cover?
 
-| Test | BR-1 | BR-2 | BR-3 |
+| Test | FR-1 | FR-2 | FR-3 |
 |---|---|---|---|
 | TC1.1 | ✓ | | |
 | TC1.2 | ✓ | | |
 | TC1.3 | ✓ | | |
+| TC1.4 | ✓ | | |
+| TC1.5 | ✓ | | |
 | **Coverage** | 3 cases | | |
 
 ## Test cases
