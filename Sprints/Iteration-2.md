@@ -20,8 +20,7 @@ Time is tracked directly on each issue via `/spend`. For a full breakdown, open 
 | Label | Issues | Estimated (h) | Actual (h) |
 |---|---|---|---|
 | `development` | [#4](https://gitlab.lnu.se/1dv613/template/project/-/issues/4) | 2 | 3 |
-| `documentation` | [#6](https://gitlab.lnu.se/1dv613/template/project/-/issues/6) | 2 | 3 |
-| `learning` | [#5](https://gitlab.lnu.se/1dv613/template/project/-/issues/5) | - | 7 |
+| `learning` | [#5](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/issues/20) | - | 7 |
 | | **Total** | 4 | 13 |
 | | **Total project** | | 13 |
 
