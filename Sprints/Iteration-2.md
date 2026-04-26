@@ -12,8 +12,8 @@ This iteration was not very good for me. I did not got a lot of work done. I did
 
 | Label | Issues | Estimated (h) | Actual (h) |
 |---|---|---|---|
-| `development` | 1dv613/student/rh223ea/project-hub#7 https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/issues/8 | 6 | 3 |
-| `learning` | [#5](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/issues/20) | 8 | - |
+| `development` | 1dv613/student/rh223ea/project-hub#7 1dv613/student/rh223ea/project-hub#8 | 6 | 3 |
+| `learning` | 1dv613/student/rh223ea/project-hub/-/issues/20) | 8 | - |
 | | **Total** | 8 | 13 |
 | | **Total project** | | 13 |
 
