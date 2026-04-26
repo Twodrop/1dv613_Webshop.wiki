@@ -2,19 +2,11 @@
 
 ## Reflection
 
-*What went well? What didn't? What carries over to next iteration?*
-
-> **Example reflection - replace this with your own:**
->
-> Setting up the development environment took twice as long as estimated - Node version conflicts and missing env variables. Next time I'll budget more time for setup and document the steps immediately so I don't repeat them.
->
-> Writing the vision went smoothly. The base requirements took longer because I kept second-guessing scope - I need to be more decisive and treat requirements as living documents, not final commitments.
->
-> **Carries over to Iteration 1:** Add a proper `.env.example` file before starting implementation.
+This iteration was not very good for me. I did not got a lot of work done. I did manage to start my development and get two of the planned issues done. So the majority of the planned issues will carry over to iteration 3.
 
 ## Goals this iteration
 
-Set up the project foundation - vision, initial requirements, repo structure, and development environment. No features are implemented this iteration; the goal is to be ready to build from week 1.
+-
 
 ## Time summary
 
