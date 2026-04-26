@@ -1,4 +1,4 @@
-**Milestone:** [Iteration 2](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/2) · **Iteration cadence:** [View in GitLab](https://gitlab.lnu.se/1dv613/template/project/-/cadences) · **Period:** 2026-03-30 - 2026-04-05
+**Milestone:** [Iteration 2](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/2) · **Iteration cadence:** [View in GitLab](https://gitlab.lnu.se/1dv613/template/project/-/cadences) · **Period:** 2026-04-20 - 2026-04-24
 
 ## Reflection
 
