@@ -1,6 +1,6 @@
 **Date:**  27/4-2026
 **Version:** *run `git describe --tags --dirty` and paste output here*  
-**Test environment:** *OS, browser, device*
+**Test environment:** *MacOS, Chrome*
 
 ## Results
 
