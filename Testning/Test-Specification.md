@@ -66,7 +66,9 @@ Coverage matrix - which requirements does each test cover?
 #### Steps
 1. Enter `testuser@example.com` in the email field
 2. Enter `Secret123` in the password field
-3. Click **Register**
+3. Enter `Robin` in the first name field
+4. Enter `Helander` in the last name field
+5. Click **Register**
 
 #### Expected result
 - Registration is rejected
@@ -88,3 +90,35 @@ Coverage matrix - which requirements does each test cover?
 #### Expected result
 - Registration is rejected
 - An error message states the password must be at least 8 characters
+
+---
+
+### TC1.4 Successful login
+
+**Requirement:** FR-1  
+**Precondition:** An account for testuser@example.com with password Secret123 already exists. App is running and the login page is open.
+
+#### Steps
+1. Enter testuser@example.com in the email field
+2. Enter Secret123 in the password field
+3. Click **Login**
+
+#### Expected result
+- User is redirected to the home page
+- A success welcome message is shown that includes the users first name
+
+---
+
+### TC1.5 Failed login — wrong password
+
+**Requirement:** FR-1  
+**Precondition:** An account for testuser@example.com exists. App is running and the login page is open.
+
+#### Steps
+1. Enter testuser@example.com in the email field
+2. Enter WrongPass1 in the password field
+3. Click **Login**
+
+#### Expected result
+- Login is rejected
+- An error message indicates the credentials are invalid
