@@ -6,7 +6,7 @@ This iteration was not very good for me. I did not got a lot of work done. I did
 
 ## Goals this iteration
 
--
+I did not write any goals this iteration.
 
 ## Time summary
 
