@@ -6,7 +6,7 @@
 
 | Test | Result | Comment |
 |---|---|---|
-| TC1.1 | ✅ Pass | |
+| TC1.1 | ❌ Fail | No success message is shown |
 | TC1.2 | ✅ Pass | |
 | TC1.3 | ✅ Pass | |
 | TC1.4 | ✅ Pass | |
