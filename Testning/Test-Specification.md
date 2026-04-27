@@ -106,6 +106,7 @@ Coverage matrix - which requirements does each test cover?
 #### Expected result
 - User is redirected to the home page
 - A success welcome message is shown that includes the users first name
+- Login and Register links are gone and are replaced with a Logout link
 
 ---
 
