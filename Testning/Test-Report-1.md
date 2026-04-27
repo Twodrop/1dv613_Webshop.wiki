@@ -12,9 +12,6 @@
 | TC1.4 | ✅ Pass | |
 | TC1.5 | ✅ Pass | |
 
-## Automated test coverage
-
-*Screenshot or output from your test runner.*
 
 ## Findings & improvements
 
