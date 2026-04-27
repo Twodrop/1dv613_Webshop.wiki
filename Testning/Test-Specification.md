@@ -52,7 +52,7 @@ Coverage matrix - which requirements does each test cover?
 3. Click **Register**
 
 #### Expected result
-- User is redirected to the application
+- User is redirected to the home page
 - A success message is shown
 - The user can now log in with the same credentials
 
