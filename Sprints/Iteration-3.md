@@ -13,8 +13,8 @@ I felt this iteration went better than iteration 2. I didn't get as much develop
 
 | Label | Issues | Estimated (h) | Actual (h) |
 |---|---|---|---|
-| `development` |  |  | |
-| `learning` |  |  | - |
-| | **Total** |  |  |
+| `development` |  | 17 | 12 |
+| `learning` |  | - | 14 |
+| | **Total** |  | 26 |
 | | **Total project** | |  |
 
