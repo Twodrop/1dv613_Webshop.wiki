@@ -2,11 +2,12 @@
 
 ## Reflection
 
-TODO
+I felt this iteration went better than iteration 2. I didn't get as much development time in as i had planned, i managed to spend a lot of time on learning and a lesser extent overhead. It was nice to dip my toes into the collabarite aspect of development with this weeks group assignment, even though i don't think i contribute anything of practical use, it was fun to explore Git more.
 
 ## Goals this iteration
 
--
+- Create a testable products page
+- Work abit more with the CSS of the website
 
 ## Time summary
 
