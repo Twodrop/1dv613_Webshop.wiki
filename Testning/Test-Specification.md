@@ -45,11 +45,11 @@ Coverage matrix - which requirements does each test cover?
 | TC1.3 |   ✓  |      |      |
 | TC1.4 |   ✓  |      |      |
 | TC1.5 |   ✓  |      |      |
-| TC2.1 |      |      |      |
-| TC2.2 |      |      |      |
-| TC2.3 |      |      |      |
-| TC2.4 |      |      |      |
-| TC2.5 |      |      |      |
+| TC2.1 |      |   ✓  |      |
+| TC2.2 |      |   ✓  |      |
+| TC2.3 |      |   ✓  |      |
+| TC2.4 |      |   ✓  |      |
+| TC2.5 |      |   ✓  |      |
 | **Coverage** | 10 cases | | |
 
 ## Test cases
