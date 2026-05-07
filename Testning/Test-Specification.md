@@ -10,14 +10,13 @@ FR-1 User Accounts & Authentication
        ├─ TC1.2 Duplicate email rejected
        ├─ TC1.3 Short password rejected
        ├─ TC1.4 Successful login
-       └  TC1.5 Failed login
+       └─ TC1.5 Failed login
 FR-2 Product Listing & Search
        ├─ TC2.1 Display all products on initial page load
        ├─ TC2.2 Search products by name
        ├─ TC2.3 Search products by category
        ├─ TC2.4 Search returns no results
-       ├─ TC2.5 Pagination navigation
-       └  TC2.6 View product details
+       └─ TC2.5 Pagination navigation
 ```
 
 A user flow describes *what the user does*. A requirement formalises *what the system must support*. A test case verifies *that it actually works* with specific input and expected output.
@@ -46,13 +45,12 @@ Coverage matrix - which requirements does each test cover?
 | TC1.3 |   ✓  |      |      |
 | TC1.4 |   ✓  |      |      |
 | TC1.5 |   ✓  |      |      |
-| TC2.1 |      |   ✓  |      |
-| TC2.2 |      |   ✓  |      |
-| TC2.3 |      |   ✓  |      |
-| TC2.4 |      |   ✓  |      |
-| TC2.5 |      |   ✓  |      |
-| TC2.6 |      |   ✓  |      |
-| **Coverage** | 11 cases | | |
+| TC2.1 |      |      |      |
+| TC2.2 |      |      |      |
+| TC2.3 |      |      |      |
+| TC2.4 |      |      |      |
+| TC2.5 |      |      |      |
+| **Coverage** | 10 cases | | |
 
 ## Test cases
 
@@ -140,40 +138,6 @@ Coverage matrix - which requirements does each test cover?
 - An error message indicates the credentials are invalid
 
 
-
-## Traceability
-
-Test cases are derived from requirements:
-
-```
-FR-2 Product Listing & Search
-       ├─ TC2.1 Display all products on initial page load
-       ├─ TC2.2 Search products by name
-       ├─ TC2.3 Search products by category
-       ├─ TC2.4 Search returns no results
-       ├─ TC2.5 Pagination navigation
-       ├─ TC2.6 View product details
-```
-
-
-
-## Test suites
-
-Coverage matrix:
-
-| Test | FR-2 |
-|---|---|
-| TC2.1 | ✓ |
-| TC2.2 | ✓ |
-| TC2.3 | ✓ |
-| TC2.4 | ✓ |
-| TC2.5 | ✓ |
-| TC2.6 | ✓ |
-| **Coverage** | 6 cases |
-
----
-
-## Test cases
 
 ### TC2.1 Display all products on initial page load
 
