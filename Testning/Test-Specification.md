@@ -137,7 +137,7 @@ Coverage matrix - which requirements does each test cover?
 - Login is rejected
 - An error message indicates the credentials are invalid
 
-
+---
 
 ### TC2.1 Display all products on initial page load
 
