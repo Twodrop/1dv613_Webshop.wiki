@@ -11,9 +11,8 @@ All requirements - functional and non-functional - are tracked in [**GitLab Requ
 | FR-4 | Shopping Cart | 1dv613/student/rh223ea/project-hub#28 1dv613/student/rh223ea/project-hub#27 | 
 | FR-5 | Checkout Flow | | | FR-6 | Admin Dashboard | |
 
-Each requirement should eventually be linked to one or more [GitLab Issues](https://gitlab.lnu.se/1dv613/template/project/-/issues) that implement it, and one or more test cases that verify it.
+Each requirement should eventually be linked to one or more [GitLab Issues](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/issues) that implement it, and one or more test cases that verify it.
 
-> **Note for students:** Replace the Issues link above with your own project's Issues URL.
 
 ## Development standards
 
