@@ -6,8 +6,7 @@ All requirements - functional and non-functional - are tracked in **[GitLab Requ
 | REQ | Name | Issues |
 | ------ | ------ | ------ |
 |    FR-1    |    User Accounts & Authentication    |        |
-|    FR-2    |    Product Catalog     |   1dv613/student/rh223ea/project-hub#23 1dv613/student/rh223ea/project-hub#22
-1dv613/student/rh223ea/project-hub#21
+|    FR-2    |    Product Catalog     |   1dv613/student/rh223ea/project-hub#23 1dv613/student/rh223ea/project-hub#22 1dv613/student/rh223ea/project-hub#21
      |
 |    FR-3    |    Product Details Page    |    1dv613/student/rh223ea/project-hub#26    |
 |    FR-4    |     Shopping Cart   |   1dv613/student/rh223ea/project-hub#28  1dv613/student/rh223ea/project-hub#27  |
