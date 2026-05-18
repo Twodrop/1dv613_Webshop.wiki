@@ -14,8 +14,8 @@ This week was very lacking in development of the features, due to it being a 4 d
 
 | Label | Issues | Estimated (h) | Actual (h) |
 |---|---|---|---|
-| `development` | #31 |  | 1d |
+| `development` | #31 #30 #22 #18| 2d1h  | 1d |
 | `learning` |  | - | 2d |
-| | **Total** |  |  |
+| | **Total** |  | 3d |
 | | **Total project** | |  |
 
