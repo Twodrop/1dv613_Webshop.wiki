@@ -8,7 +8,8 @@ TODO
 
 - Clear my entire backlog of feature issues.
 - Add automated tests using playwright.
-- Skapa manuella tester för cart och admin features.
+- Create manual tests for cart and admin features.
+- Work on non-functional requirements.
 
 ## Time summary
 
