@@ -24,6 +24,6 @@ Paste screenshots or a link here.*
 
 ## Design decisions
 
-*Any notable UX choices worth explaining? E.g. why a certain layout, navigation pattern, or interaction.*
+I have chosen to use components from https://oxbowui.com/.
 
 -
