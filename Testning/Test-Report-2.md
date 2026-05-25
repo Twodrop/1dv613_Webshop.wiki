@@ -1,10 +1,11 @@
-**Date:**  25/5-2026
-**Version:** -  
-**Test environment:** *MacOS, Chrome*
+
 
 ## Results
 
 ### Manual tests 
+**Date:**  25/5-2026
+**Version:** -  
+**Test environment:** *MacOS, Chrome*
 
 | Test | Result | Comment |
 |---|---|---|
@@ -20,6 +21,10 @@
 | TC2.5 | ✅ Pass | |
 
 ### Automated tests (Playwright) 
+**Date:**  24/5-2026
+**Version:** -  
+**Test environment:** On production server, Playwright using Webkit, Chromium and Firefox
+
 ![Playwright_Test_Report](uploads/778caadc557fd665cf230df1d13662f7/Playwright_Test_Report.png){width=323 height=600}
 
 ## Findings & improvements
