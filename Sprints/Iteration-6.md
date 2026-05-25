@@ -2,7 +2,7 @@
 
 ## Reflection
 
-TODO
+I didn't manage to clear my entire backlog, i also didn't create any manual tests. I did manage to create automated tests using playwright and implement them into my CI/CD pipeline. In addition to the automated tests i did a lot of work with the front end of my app, the UI is now much cleaner and better looking. My automated tests are relatively simple, but i do have one that tests an entire flow of the system (at least how far its been developed).
 
 ## Goals this iteration
 
