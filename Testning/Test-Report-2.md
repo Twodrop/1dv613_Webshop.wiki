@@ -20,8 +20,7 @@
 | TC2.5 | ✅ Pass | |
 
 ### Automated tests (Playwright) 
-TODO
-
+![Playwright_Test_Report](uploads/778caadc557fd665cf230df1d13662f7/Playwright_Test_Report.png){width=323 height=600}
 
 ## Findings & improvements
 
