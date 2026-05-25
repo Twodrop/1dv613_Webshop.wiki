@@ -15,8 +15,8 @@ TODO
 
 | Label | Issues | Estimated (h) | Actual (h) |
 |---|---|---|---|
-| `development` | |   |  |
-| `learning` |  | - |  |
-| | **Total** |  |  |
+| `development` | #36 #37 #30 | 24h  | 22h |
+| `learning` | #38 | - | 4h |
+| | **Total** | 24h | 26h |
 | | **Total project** | |  |
 
