@@ -13,10 +13,10 @@
 *What is this project? What are you NOT building (to keep it realistic)?*
 
 **In scope:**
--
+A backend + frontend for a webshop. With continually added features, starting at a products pages and ending with a checkout flow.
 
 **Out of scope:**
--
+Having a properly secured and safe webshop that could actually be used in real life. Since i doubt there would be time, and also from an ethical point of view i lack the confidence to include this in the scope as a novel webdeveloper.
 
 ## Milestones
 
