@@ -2,11 +2,11 @@
 
 | | |
 |---|---|
-| Project name | |
-| Developer | |
+| Project name | Webshop |
+| Developer | Robin Helander |
 | Course | 1DV613 |
-| Start date | |
-| End date | |
+| Start date |2026-03-30|
+| End date |2026-06-07|
 
 ## Scope
 
@@ -20,14 +20,18 @@
 
 ## Milestones
 
-Each milestone maps to a GitLab Milestone and ends with a Git tag.
-[View milestones](https://gitlab.lnu.se/1dv613/template/project/-/milestones)
+[View milestones](https://gitlab.lnu.se/1dv613/student/rh2223ea/project-hub/-/milestones)
 
 | Milestone | Git tag | Due date | Done |
 |---|---|---|---|
-| Iteration 0 - planning | `v0.1.0` | | ☐ |
-| Iteration 1 | `v0.2.0` | | ☐ |
-| Iteration 2 | `v0.3.0` | | ☐ |
+| Iteration 0 - planning | `-` | | ☐ |
+| Iteration 1 | `-` | | ☐ |
+| Iteration 2 | `-` | | ☐ |
+| Iteration 3 | `-` | | ☐ |
+| Iteration 4 | `-` | | ☐ |
+| Iteration 5 | `-` | | ☐ |
+| Iteration 6 | `-` | | ☐ |
+| Iteration 7 | `-` | | ☐ |
 | Final delivery | `v1.0.0` | | ☐ |
 
 ## Risks
