@@ -11,6 +11,6 @@
 | | |
 |---|---|
 | Issues | [View all issues](https://gitlab.lnu.se/1dv613/template/project/-/issues) |
-| Milestones | [View milestones](https://gitlab.lnu.se/1dv613/template/project/-/milestones) |
+| Milestones | [View milestones](https://gitlab.lnu.se/1dv613/student/rh223ea//project-hub/-/milestones) |
 | Repository | [Browse code](https://gitlab.lnu.se/1dv613/template/project/-/tree/main) |
 | Demo | [Demo film](Demonstrationsfilm) |
