@@ -24,13 +24,13 @@
 
 | Milestone | Git tag | Due date | Done |
 |---|---|---|---|
-| Iteration 0 - planning | `-` | | ☐ |
-| Iteration 1 | `-` | | ☐ |
-| Iteration 2 | `-` | | ☐ |
-| Iteration 3 | `-` | | ☐ |
-| Iteration 4 | `-` | | ☐ |
-| Iteration 5 | `-` | | ☐ |
-| Iteration 6 | `-` | | ☐ |
+| Iteration 0 - planning | `-` | | ☑ |
+| Iteration 1 | `-` | | ☑ |
+| Iteration 2 | `-` | | ☑ |
+| Iteration 3 | `-` | | ☑ |
+| Iteration 4 | `-` | | ☑ |
+| Iteration 5 | `-` | | ☑ |
+| Iteration 6 | `-` | | ☑ |
 | Iteration 7 | `-` | | ☐ |
 | Final delivery | `v1.0.0` | | ☐ |
 
