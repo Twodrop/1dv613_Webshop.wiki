@@ -10,7 +10,6 @@
 
 ## Scope
 
-*What is this project? What are you NOT building (to keep it realistic)?*
 
 **In scope:**
 A backend + frontend for a webshop. With continually added features, starting at a products pages and ending with a checkout flow.
