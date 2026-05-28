@@ -50,4 +50,3 @@ An issue is done when:
 - [ ] Code is written and pushed
 - [ ] Tests pass
 - [ ] Reviewed (or self-reviewed if solo)
-- [ ] Merged to main branch
