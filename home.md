@@ -6,11 +6,11 @@
 
 ## Quick links
 
-> **Setup:** Replace `1dv613/template/project` in the links below with your own project path (e.g. `1dv613/students/en999xx/projekt`).
+> **Setup:** Replace `1dv613/template/project` in the links below with your own project path (e.g. `1dv613/student/rh223ea/project-hub`).
 
 | | |
 |---|---|
-| Issues | [View all issues](https://gitlab.lnu.se/1dv613/template/project/-/issues) |
+| Issues | [View all issues](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/issues) |
 | Milestones | [View milestones](https://gitlab.lnu.se/1dv613/student/rh223ea//project-hub/-/milestones) |
-| Repository | [Browse code](https://gitlab.lnu.se/1dv613/template/project/-/tree/main) |
+| Repository | [Browse code](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/tree/main) |
 | Demo | [Demo film](Demonstrationsfilm) |
