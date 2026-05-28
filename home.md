@@ -1,12 +1,9 @@
 # Welcome
 
-*This is your project's wiki home page. Replace this text with a short intro to your project - what it is, who it's for, and what it does. A screenshot or demo GIF works great here.*
+This project is a board game and card game webshop built for customers who want to browse products, search the catalog, add items to a cart, and create an account. It also includes an admin area for managing products and store content, making it a practical full-stack e-commerce project for learning and demonstrating authentication, sessions, and database-driven shopping features.
 
-> ⚠️ Remove all placeholder text written in *italics* across every wiki page - including this line. They are instructions, not content.
 
 ## Quick links
-
-> **Setup:** Replace `1dv613/template/project` in the links below with your own project path (e.g. `1dv613/student/rh223ea/project-hub`).
 
 | | |
 |---|---|
