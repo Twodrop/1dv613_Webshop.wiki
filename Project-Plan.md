@@ -34,18 +34,15 @@ Having a properly secured and safe webshop that could actually be used in real l
 | Final delivery | `v1.0.0` | | ☐ |
 
 ## Risks
-
-*Top risks only. Update as the project progresses.*
-
-| Risk | Likelihood (1-3) | Impact (1-3) | Mitigation |
-|---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
+| Checkout scope grows too large for the remaining time. | 3 | 3 | Keep checkout minimal, prioritize the user journey, and cut non-essential polish if needed. |
+| Backend and frontend integration issues slow down feature delivery. | 2 | 3 | Build and test each feature end to end as soon as the API or view changes are made. |
+| Test coverage misses regressions in core webshop flows. | 2 | 3 | Keep Playwright tests for the main paths and add focused tests for new behavior. |
 
 ## Definition of Done
 
 An issue is done when:
-- [ ] Code is written and pushed
-- [ ] Tests pass
-- [ ] Reviewed (or self-reviewed if solo)
+- [ ] Code is written and pushed.
+- [ ] Relevant automated or manual tests pass.
+- [ ] The change is reviewed, or self-reviewed if working alone.
+- [ ] The change matches the intended iteration scope.
+- [ ] Any related documentation or planning notes are updated.
