@@ -34,6 +34,8 @@ Having a properly secured and safe webshop that could actually be used in real l
 | Final delivery | `v1.0.0` | | ☐ |
 
 ## Risks
+| Risk | Likelihood (1-3) | Impact (1-3) | Mitigation |
+|---|---|---|---|
 | Checkout scope grows too large for the remaining time. | 3 | 3 | Keep checkout minimal, prioritize the user journey, and cut non-essential polish if needed. |
 | Backend and frontend integration issues slow down feature delivery. | 2 | 3 | Build and test each feature end to end as soon as the API or view changes are made. |
 | Test coverage misses regressions in core webshop flows. | 2 | 3 | Keep Playwright tests for the main paths and add focused tests for new behavior. |
