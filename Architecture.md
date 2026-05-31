@@ -15,9 +15,10 @@ Use [Excalidraw](https://excalidraw.com), [draw.io](https://draw.io), or any too
 |Product|Products|AuthController|
 | |Products/Product|ProductController|
 | |User/Login|CartController|
-| |User/Register| |
+| |User/Register|AdminController|
 | |Cart||
 | |Cart/Checkout||
+| |Admin||
 ## Key decisions
 
 *Why did you pick the tech you picked? One line per decision is enough.*
