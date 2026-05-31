@@ -24,7 +24,7 @@ Having a properly secured and safe webshop that could actually be used in real l
 
 [View milestones](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones)
 
-[Iteration 0](/milestones/1)
+[Iteration 0](/project-hub/-/milestones/1)
 
 | Milestone | Git tag | Due date | Done |
 |---|---|---|---|
