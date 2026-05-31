@@ -18,11 +18,11 @@ FR-2 Product Listing & Search
        ├─ TC2.4 Search returns no results
        └─ TC2.5 Pagination navigation
 FR-3 Product Details Page
-       └─ TC3.1 TODO
+       └─ TC3.1 Individual Product Details Page
 FR-4 Shopping Cart
-       └─ TC4.1 TODO
+       └─ TC4.1 Shopping Cart page
 FR-6 Admin Dashboard
-       └─ TC6.1 TODO
+       └─ TC6.1 Admin page
 ```
 
 ---
@@ -232,7 +232,7 @@ Coverage matrix - which requirements does each test cover?
 
 ---
 
-### TC3.1 Product details page
+### TC3.1 Individual Product Details Page
 
 **Requirement:** FR-3  
 **Precondition:** App is running. A product with the slug `root` exists in the database. User navigates to the products page.
@@ -251,7 +251,7 @@ Coverage matrix - which requirements does each test cover?
 
 ---
 
-### TC4.1 Shopping cart
+### TC4.1 Shopping cart page
 
 **Requirement:** FR-4  
 **Precondition:** App is running. A product exists on the products page and has been added to the cart in the current browser session.
@@ -273,7 +273,7 @@ Coverage matrix - which requirements does each test cover?
 
 ---
 
-### TC6.1 Admin dashboard
+### TC6.1 Admin page
 
 **Requirement:** FR-6  
 **Precondition:** App is running. An admin user exists and is logged in.
