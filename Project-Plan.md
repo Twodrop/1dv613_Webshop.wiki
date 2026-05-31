@@ -30,12 +30,12 @@ Having a properly secured and safe webshop that could actually be used in real l
 |---|---|---|---|
 | [Iteration 0](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/1) | `-` | | ☑ |
 | Iteration 1 | `-` | | ☑ |
-| Iteration 2 | `-` | | ☑ |
-| Iteration 3 | `-` | | ☑ |
-| Iteration 4 | `-` | | ☑ |
-| Iteration 5 | `-` | | ☑ |
-| Iteration 6 | `-` | | ☑ |
-| Iteration 7 | `-` | | ☐ |
+| [Iteration 2](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/2) | `-` | | ☑ |
+| [Iteration 3](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/3) | `-` | | ☑ |
+| [Iteration 4](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/4) | `-` | | ☑ |
+| [Iteration 5](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/5)| `-` | | ☑ |
+| [Iteration 6](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/6) | `-` | | ☑ |
+| [Iteration 7](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/7) | `-` | | ☐ |
 | Final delivery | `v1.0.0` | | ☐ |
 
 ## Risks
