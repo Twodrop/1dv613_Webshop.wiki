@@ -17,6 +17,12 @@ FR-2 Product Listing & Search
        ├─ TC2.3 Search products by category
        ├─ TC2.4 Search returns no results
        └─ TC2.5 Pagination navigation
+FR-3 Product Details Page
+       └─ TC3.1 TODO
+FR-4 Shopping Cart
+       └─ TC4.1 TODO
+FR-6 Admin Dashboard
+       └─ TC6.1 TODO
 ```
 
 A user flow describes *what the user does*. A requirement formalises *what the system must support*. A test case verifies *that it actually works* with specific input and expected output.
@@ -38,18 +44,21 @@ A user flow describes *what the user does*. A requirement formalises *what the s
 
 Coverage matrix - which requirements does each test cover?
 
-| Test  | FR-1 | FR-2 | FR-3 |
-|-------|------|------|------|
-| TC1.1 |   ✓  |      |      | 
-| TC1.2 |   ✓  |      |      |
-| TC1.3 |   ✓  |      |      |
-| TC1.4 |   ✓  |      |      |
-| TC1.5 |   ✓  |      |      |
-| TC2.1 |      |   ✓  |      |
-| TC2.2 |      |   ✓  |      |
-| TC2.3 |      |   ✓  |      |
-| TC2.4 |      |   ✓  |      |
-| TC2.5 |      |   ✓  |      |
+| Test  | FR-1 | FR-2 | FR-3 | FR-4 | FR-6 |
+|-------|------|------|------|------|------|
+| TC1.1 |   ✓  |      |      |      |      | 
+| TC1.2 |   ✓  |      |      |      |      |
+| TC1.3 |   ✓  |      |      |      |      |
+| TC1.4 |   ✓  |      |      |      |      |
+| TC1.5 |   ✓  |      |      |      |      |
+| TC2.1 |      |   ✓  |      |      |      |
+| TC2.2 |      |   ✓  |      |      |      |
+| TC2.3 |      |   ✓  |      |      |      |
+| TC2.4 |      |   ✓  |      |      |      |
+| TC2.5 |      |   ✓  |      |      |      |
+| TC3.1 |      |      |   ✓  |      |      |
+| TC4.1 |      |      |      |   ✓  |      |
+| TC6.1 |      |      |      |      |   ✓  |
 | **Coverage** | 10 cases | | |
 
 ## Test cases
