@@ -5,7 +5,7 @@ All requirements - functional and non-functional - are tracked in [**GitLab Requ
 
 | REQ | Name | Issues |
 |-----|------|--------|
-| FR-1 #12| User Accounts & Authentication | #8 #18 #7 |
+| [FR-1](#12)| User Accounts & Authentication | #8 #18 #7 |
 | FR-2 #13| Product Catalog | #23 #22 #21 |
 | FR-3 #14| Product Details Page | #26 | 
 | FR-4 #15| Shopping Cart | #28 #27 | 
