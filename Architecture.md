@@ -18,13 +18,12 @@ This is a three-tier MVC webshop architecture: the Express server receives HTTP 
 | |Cart||
 | |Cart/Checkout||
 | |Admin||
-## Key decisions
 
-*Why did you pick the tech you picked? One line per decision is enough.*
+## Key decisions
 
 - **Why [Express+EJS]:** I found when previously working with EJS+Express that the server side aspect was interesting and not something i had worked on before, so i wanted to take this project as an opportunity to delve deeper.
 - **Why [MongoDB]:** I feel that my knowledge of document based databases like MongoDB was lacking, so i choose it here to learn more. 
-- **Why [deployment]:**
+- **Why [Nginx]:** I have previous experience with it, and it seemed appropriate for this type of application.
 
 
 Written with AI assistant.
