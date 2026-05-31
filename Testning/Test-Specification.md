@@ -25,8 +25,6 @@ FR-6 Admin Dashboard
        └─ TC6.1 TODO
 ```
 
-A user flow describes *what the user does*. A requirement formalises *what the system must support*. A test case verifies *that it actually works* with specific input and expected output.
-
 ---
 
 ## Test plan
@@ -59,7 +57,7 @@ Coverage matrix - which requirements does each test cover?
 | TC3.1 |      |      |   ✓  |      |      |
 | TC4.1 |      |      |      |   ✓  |      |
 | TC6.1 |      |      |      |      |   ✓  |
-| **Coverage** | 10 cases | | |
+| **Coverage** | 13 cases | 
 
 ## Test cases
 
