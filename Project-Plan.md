@@ -19,7 +19,7 @@ Having a properly secured and safe webshop that could actually be used in real l
 
 ## Milestones
 
-[View milestones](https://gitlab.lnu.se/1dv613/student/rh2223ea/project-hub/-/milestones)
+[View milestones](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones)
 
 | Milestone | Git tag | Due date | Done |
 |---|---|---|---|
