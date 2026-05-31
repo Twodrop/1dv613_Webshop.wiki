@@ -234,4 +234,64 @@ Coverage matrix - which requirements does each test cover?
 
 ---
 
+### TC3.1 Product details page
+
+**Requirement:** FR-3  
+**Precondition:** App is running. A product with the slug `root` exists in the database. User navigates to the products page.
+
+#### Steps
+1. Navigate to the products page
+2. Click the product card for `Root` or open `/products/root`
+3. Observe the product details page
+
+#### Expected result
+- The page title is the product name
+- The primary product image is shown
+- The product name, price, and description are displayed
+- The product category tags are shown
+- An **Add to cart** button is visible
+
+---
+
+### TC4.1 Shopping cart
+
+**Requirement:** FR-4  
+**Precondition:** App is running. A product exists on the products page and has been added to the cart in the current browser session.
+
+#### Steps
+1. Navigate to the products page
+2. Click **Add to cart** for a product
+3. Navigate to the cart page
+4. Observe the cart contents
+5. Increase and decrease the quantity of the item
+6. Remove the item from the cart
+
+#### Expected result
+- The cart page shows the added product name and price
+- The quantity starts at 1
+- The total price is shown when the cart is not empty
+- Quantity updates change the total price
+- Removing the last item shows the empty cart message
+
+---
+
+### TC6.1 Admin dashboard
+
+**Requirement:** FR-6  
+**Precondition:** App is running. An admin user exists and is logged in.
+
+#### Steps
+1. Navigate to the admin page
+2. Observe the dashboard
+3. Open the **Add New Product** modal
+4. Verify that existing products are listed
+5. Verify that each row has edit and delete actions
+
+#### Expected result
+- The admin dashboard is accessible to an admin user
+- The product management table is shown
+- The **Add New Product** button is visible
+- Existing products are listed with edit, save, cancel, and delete controls
+- Non-admin users are not allowed to access the page
+
 Generated using AI, verified by a human.
