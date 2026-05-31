@@ -108,7 +108,7 @@ Implemented the login form, took longer due to validation edge cases.
 /spend 3h
 ```
 
-## Versioning
+## Versioning - TODO
 
 This project uses [semantic versioning](https://semver.org) with Git tags: `vMAJOR.MINOR.PATCH`
 
