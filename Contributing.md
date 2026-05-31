@@ -59,9 +59,9 @@ docker-compose -f docker-compose.dev.yml up --build -d
 
 *What conventions are you following? Link to a style guide if there is one.*
 
-- Language/framework style guide:
-- Linting tool:
-- Formatting tool:
+- Language/framework style guide: JavaScript/Node.js following the [Linnaeus University (LNU) style guide](https://www.npmjs.com/package/@lnu/eslint-config).
+- Linting tool: ESLint
+- Formatting tool: ESLint (npm run lint:fix) for Javascript and EJS Beautify for the ejs components.
 
 ## Branching
 
