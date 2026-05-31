@@ -29,4 +29,4 @@
 
 ---
 
-[Source code](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/tree/main) · [Issues](https://gitlab.lnu.se/1dv613/template/project/-/issues) · [Milestones](https://gitlab.lnu.se/1dv613/template/project/-/milestones) · [Requirements](https://gitlab.lnu.se/1dv613/template/project/-/requirements_management/requirements)
+[Source code](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/tree/main) · [Issues](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/issues) · [Milestones](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones) · [Requirements](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/requirements_management/requirements)
