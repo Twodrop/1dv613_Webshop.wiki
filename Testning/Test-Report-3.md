@@ -38,3 +38,4 @@
 |Admin playwright tests is missing authentication for admin page|admin.spec.js| |
 |Add to cart button on individual product page is not working|TC3.1 (not part of test, but found during)|        |
 |Remember me for 30 days button is there, but functionality is not implemented| none        |     |
+|Links in footer just links to homepage |  none |     |
