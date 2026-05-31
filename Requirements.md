@@ -21,7 +21,5 @@ Each requirement should eventually be linked to one or more [GitLab Issues](http
 
 ## Development standards
 
-_Team conventions for how to work - not system requirements._
-
 - Coding standard and Branching strategy: see [Contributing](Contributing)
 - Languages/frameworks: see [Project Vision](Project-Vision)
