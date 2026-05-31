@@ -9,7 +9,7 @@ title: Project Plan & Risks
 | Developer | Robin Helander |
 | Course | 1DV613 |
 | Start date |2026-03-30|
-| End date |2026-06-07|
+| End date |2026-06-05|
 
 ## Scope
 
@@ -18,7 +18,7 @@ title: Project Plan & Risks
 A backend + frontend for a webshop. With continually added features, starting at a products pages and ending with a checkout flow.
 
 **Out of scope:**
-Having a properly secured and safe webshop that could actually be used in real life. Since i doubt there would be time, and also from an ethical point of view i lack the confidence to include this in the scope as a novel webdeveloper.
+Having a properly secured and safe webshop that could actually be used in real life. Since i doubt there would be time, and also from an ethical point of view i lack the confidence to include this in the scope as a novel web developer.
 
 ## Milestones
 
@@ -27,15 +27,14 @@ Having a properly secured and safe webshop that could actually be used in real l
 
 | Milestone | Git tag | Due date | Done |
 |---|---|---|---|
-| [Iteration 0](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/1) | `-` | | ☑ |
-| Iteration 1 | `-` | | ☑ |
-| [Iteration 2](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/2) | `-` | | ☑ |
-| [Iteration 3](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/3) | `-` | | ☑ |
-| [Iteration 4](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/4) | `-` | | ☑ |
-| [Iteration 5](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/5)| `-` | | ☑ |
-| [Iteration 6](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/6) | `-` | | ☑ |
-| [Iteration 7](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/7) | `-` | | ☐ |
-| Final delivery | `v1.0.0` | | ☐ |
+| [Iteration 0](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/1) | `-` |19/4| ☑ |
+| [Iteration 2](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/2) | `-` |24/4| ☑ |
+| [Iteration 3](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/3) | `-` |1/5| ☑ |
+| [Iteration 4](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/4) | `-` |10/5| ☑ |
+| [Iteration 5](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/5)| `-` |15/5| ☑ |
+| [Iteration 6](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/6) | `-` |24/5| ☑ |
+| [Iteration 7](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones/7) | `-` |31/5| ☑ |
+| Final delivery | `v1.0.0` |5/6| ☐ |
 
 ## Risks
 | Risk | Likelihood (1-3) | Impact (1-3) | Mitigation |
