@@ -65,9 +65,7 @@ docker-compose -f docker-compose.dev.yml up --build -d
 
 ## Branching
 
-- `main` - stable, deployable code only
-- `feature/your-feature` - one branch per issue
-- Never push directly to `main`
+No current branching is being done. Will be added when projects move publicly to github.
 
 ## Commit messages
 
@@ -78,13 +76,12 @@ Add login form
 Fix broken redirect on logout
 ```
 
-## Merging to main
+## Before commits
 
-Before merging a feature branch:
+Before make a commit to main:
 - [ ] Code works locally
 - [ ] Tests pass
 - [ ] No `.env` or secrets committed
-- [ ] Linked to an issue
 
 Run the Playwright test suite with:
 
@@ -110,24 +107,4 @@ Implemented the login form, took longer due to validation edge cases.
 
 ## Versioning - TODO
 
-This project uses [semantic versioning](https://semver.org) with Git tags: `vMAJOR.MINOR.PATCH`
-
-- **MAJOR** - breaking changes
-- **MINOR** - new features, backwards compatible
-- **PATCH** - bug fixes
-
-Each iteration ends with a tag. The tag is your deliverable - if it is not tagged, it is not done.
-
-```bash
-git describe --tags --dirty
-# -> v1.0.0          (exactly on a tag)
-# -> v1.0.0-4-gabcde (4 commits after v1.0.0)
-# -> v1.0.0-4-gabcde-dirty (uncommitted changes)
-```
-
-To tag a release:
-
-```bash
-git tag v1.0.0
-git push origin v1.0.0
-```
+No current versioning is being done. Will be added when projects move publicly to github.
