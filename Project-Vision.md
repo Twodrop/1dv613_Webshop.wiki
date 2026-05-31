@@ -32,6 +32,7 @@ General sites like Amazon also sell board games and TCG products.
 | Backend |Node+Express|
 | Database |MongoDB|
 | Deployment |Nginx|
+
 The reasoning for each part of the stack is basically the same, i choose something i have previous experience using, so i didn't have to spend time learning something new. Instead i can focus on expanding my skills in these frameworks and the project aspect of the course.
 
 ## How the documentation connects
