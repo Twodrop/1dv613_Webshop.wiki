@@ -9,6 +9,7 @@
 - [Architecture](Architecture)
 - [Design](Design)
 - [Contributing](Contributing)
+- [Ethics](Ethics)
 
 #### Testing
 - [Test Specification](Testning/Test-Specification)
