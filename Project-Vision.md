@@ -46,5 +46,3 @@ Project Vision            - high-level goals and base requirements
             └─ Test Specification   - test cases that verify each requirement (TC1.1)
                  └─ Test Report     - results from running those tests
 ```
-
-Fill these in roughly in order - you don't need everything upfront, but Vision should exist before you write design, and requirements before test cases. Architecture should be an educated guess derived from design and requirements, but can change through iterations.
