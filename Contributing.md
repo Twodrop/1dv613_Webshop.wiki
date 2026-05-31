@@ -71,11 +71,11 @@ docker-compose -f docker-compose.dev.yml up --build -d
 
 ## Commit messages
 
-Short and descriptive. Reference the issue number:
+Short and descriptive:
 
 ```
-Add login form (#12)
-Fix broken redirect on logout (#15)
+Add login form
+Fix broken redirect on logout
 ```
 
 ## Merging to main
