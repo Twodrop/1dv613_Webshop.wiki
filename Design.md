@@ -2,7 +2,7 @@
 
 **Persona: Johan Nilsson**
 - **Age / background:** 38 years old, store manager/owner responsible for keeping the product catalog updated. 
-- **Goal:** Keep product information accurate, especially prices and availability, so customers always see the right data. **
+- **Goal:** Keep product information accurate, especially prices and availability, so customers always see the right data.
 - **Frustration:** It is annoying when product details are outdated or when changes are hard to make quickly. 
 - **Uses the app to:** Login with admin credentials, open the admin page, edit product prices or other product details, and save changes.
 
@@ -48,5 +48,3 @@
 ## Design decisions
 
 To get a better looking site in a short time frame i have chosen to use components from https://oxbowui.com/ with adjustments to fit my project.
-
--
