@@ -9,7 +9,7 @@
 - [Architecture](Architecture)
 - [Design](Design)
 - [Contributing](Contributing)
-
+- [QA](QA)
 #### Testing
 - [Test Specification](Testning/Test-Specification)
 - [Test Report - Iteration 2](Testning/Test-Report-1)
