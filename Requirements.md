@@ -10,17 +10,11 @@ All requirements - functional and non-functional - are tracked in [**GitLab Requ
 | FR-3 #14| Product Details Page | #26 | 
 | FR-4 #15| Shopping Cart | #28 #27 | 
 | FR-5 #16| Checkout Flow | | 
-| FR-6 #17| Admin Dashboard | |
-| NFR-1 | Fast and responsive website. | |
-| NFR-2 | Easy to use interface that makes sense | |
-| NFR-3 | Good looking design | |
+| FR-6 #17| Admin Dashboard | #30|
+| NFR-1 #32| Fast and responsive website. | #35|
+| NFR-2 #33| Easy to use interface that makes sense | |
+| NFR-3 #34| Good looking design | #37 #39 #40|
 
-
-
-       #19 #20
-#24 #25 #29 #30
-#31 #32 #33 #34 #35 #36 #37 #38 #39 #40
-#41 #42 #43 #44 
 
 Each requirement should eventually be linked to one or more [GitLab Issues](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/issues) that implement it, and one or more test cases that verify it.
 
