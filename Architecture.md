@@ -1,11 +1,10 @@
 ## System overview
 
-This is a three-tier MVC webshop architecture: the Express server receives HTTP requests and routes them through three main modules (home, auth, and products); each route forwards requests to a corresponding controller that executes business logic; controllers query MongoDB models (User and Product schemas) to read/write data; and finally, EJS views render HTML responses back to the client with the retrieved data. Session middleware maintains user authentication state across requests.
+This is a three-tier MVC webshop architecture: the Express server receives HTTP requests and routes them through five main modules (home, auth, products, cart and admin); each route forwards requests to a corresponding controller that executes business logic; controllers query MongoDB models (User and Product schemas) to read/write data; and finally, EJS views render HTML responses back to the client with the retrieved data. Session middleware maintains user authentication state across requests.
 
 ## Diagram
 
-*Add a diagram showing your components (frontend, backend, database, external APIs).
-Use [Excalidraw](https://excalidraw.com), [draw.io](https://draw.io), or any tool - paste a screenshot or link here.*
+![Untitled_Diagram.drawio.svg](uploads/f90460b006a6188f5301224ef54a2d4b/Untitled_Diagram.drawio.svg){width=900 height=474}
 
 ## MVC
 
