@@ -7,6 +7,6 @@ This project is a board game and card game webshop built for customers who want 
 
 | | |
 |---|---|
-| Issues | [View all issues] (https://github.com/Twodrop/1dv613_Webshop/issues) |
+| Issues | [View all issues](https://github.com/Twodrop/1dv613_Webshop/issues) |
 | Repository | [Browse code](https://github.com/Twodrop/1dv613_Webshop/tree/main) |
 
