@@ -7,7 +7,6 @@ This project is a board game and card game webshop built for customers who want 
 
 | | |
 |---|---|
-| Issues | [View all issues](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/issues) |
-| Milestones | [View milestones](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/milestones) |
-| Repository | [Browse code](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/tree/main) |
-| Demo | [Demo film](Demonstrationsfilm) |
+| Issues | [View all issues] (https://github.com/Twodrop/1dv613_Webshop/issues) |
+| Repository | [Browse code](https://github.com/Twodrop/1dv613_Webshop/tree/main) |
+
