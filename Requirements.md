@@ -5,12 +5,12 @@ All requirements - functional and non-functional - are tracked in [**GitLab Requ
 
 | REQ | Name | Issue |
 |-----|------|------|
-| FR-1| User Accounts & Authentication | #1 |
-| FR-2]| Product Catalog | #2 |
-| FR-3]| Product Details Page | #3 | 
-| FR-4]| Shopping Cart | 4#| 
-| FR-5]| Checkout Flow | 5# | 
-| FR-6]| Admin Dashboard | #6 |
+| FR-1| User Accounts & Authentication | [#1] |
+| FR-2| Product Catalog | #2 |
+| FR-3| Product Details Page | #3 | 
+| FR-4| Shopping Cart | 4#| 
+| FR-5| Checkout Flow | 5# | 
+| FR-6| Admin Dashboard | #6 |
 | NFR-1| Fast and responsive website. | #7|
 | NFR-2| Easy to use interface that makes sense | #8 |
 | NFR-3| Good looking design | #9|
