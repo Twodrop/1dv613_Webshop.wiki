@@ -3,23 +3,22 @@ All requirements - functional and non-functional - are tracked in [**GitLab Requ
 - **Functional requirements** - features and behaviours the system must have
 - **Non-functional requirements** - quality, performance, security, GDPR constraints
 
-| REQ | Name | Issues |
-|-----|------|--------|
-| [FR-1](#12)| User Accounts & Authentication | #8 #18 #7 |
-| [FR-2](#13)| Product Catalog | #23 #22 #21 |
-| [FR-3](#14)| Product Details Page | #26 | 
-| [FR-4](#15)| Shopping Cart | #28 #27 | 
-| [FR-5](#16)| Checkout Flow | | 
-| [FR-6](#17)| Admin Dashboard | #30|
-| [NFR-1](#32)| Fast and responsive website. | #35|
-| [NFR-2](#33)| Easy to use interface that makes sense | |
-| [NFR-3](#34)| Good looking design | #37 #39 #40|
+| REQ | Name | Issue |
+|-----|------|------|
+| FR-1| User Accounts & Authentication | #1 |
+| FR-2]| Product Catalog | #2 |
+| FR-3]| Product Details Page | #3 | 
+| FR-4]| Shopping Cart | 4#| 
+| FR-5]| Checkout Flow | 5# | 
+| FR-6]| Admin Dashboard | #6 |
+| NFR-1| Fast and responsive website. | #7|
+| NFR-2| Easy to use interface that makes sense | #8 |
+| NFR-3| Good looking design | #9|
 
 
-Each requirement should eventually be linked to one or more [GitLab Issues](https://gitlab.lnu.se/1dv613/student/rh223ea/project-hub/-/issues) that implement it, and one or more test cases that verify it.
 
 
 ## Development standards
 
-- Coding standard and Branching strategy: see [Contributing](Contributing)
-- Languages/frameworks: see [Project Vision](Project-Vision)
+- Coding standard and Branching strategy: see [[Contributing]]
+- Languages/frameworks: see [[Project-Vision]
