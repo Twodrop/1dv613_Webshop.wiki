@@ -3,8 +3,8 @@
 ---
 
 #### Documentation
-- [[Project Vision]]
-- [[Project Plan & Risks]]
+- [[Project-Vision]]
+- [[Project-Plan]]
 - [[Requirements]]
 - [[Architecture]]
 - [[Design]]
