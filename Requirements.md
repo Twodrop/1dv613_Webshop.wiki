@@ -21,4 +21,4 @@
 ## Development standards
 
 - Coding standard and Branching strategy: see [[Contributing]]
-- Languages/frameworks: see [[Project-Vision]
+- Languages/frameworks: see [[Project-Vision]]
